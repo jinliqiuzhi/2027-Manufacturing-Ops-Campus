@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的生产营运方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **151** 个，每天自动更新。
 
-最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -31,11 +31,11 @@
 ## 目录
 
 - [生产设备管理](#生产设备管理)（52）
-- [生产计划/物料管理(PMC)](#生产计划物料管理pmc)（13）
+- [生产计划/物料管理(PMC)](#生产计划物料管理pmc)（14）
 - [厂务](#厂务)（4）
 - [生产组长/拉长](#生产组长拉长)（3）
 - [车间主任](#车间主任)（3）
-- [其他](#其他)（76）
+- [其他](#其他)（75）
 
 ## 生产设备管理
 
@@ -98,6 +98,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **中航通飞华南飞机工业** | **[生产管理岗](https://jinliqiuzhi.com/jobs/1223542.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 珠海 | 2026-12-24 | — |
 | **零八一电子集团四川红轮机械** | **[生产调度](https://jinliqiuzhi.com/jobs/1219538.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 广元 | 2026-12-22 | — |
 | ↳ | **[生产计划](https://jinliqiuzhi.com/jobs/1219537.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 广元 | 2026-12-22 | — |
 | **湖南航天诚远精密机械** | **[项目调度](https://jinliqiuzhi.com/jobs/1217358.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 长沙 | 2026-12-21 | — |
@@ -141,6 +142,9 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **驼人集团** | **[储备（技工方向）](https://jinliqiuzhi.com/jobs/1225210.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 新乡 | 2026-12-24 | — |
+| **恒瑞医疗** | **[2027届管培生-生产管理岗](https://jinliqiuzhi.com/jobs/1224148.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | — | 2026-12-24 | — |
+| **东方日升** | **[变更管理工程师](https://jinliqiuzhi.com/jobs/1225109.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 宁波 | 2026-12-24 | — |
 | **电投生物质能源** | **[运行岗](https://jinliqiuzhi.com/jobs/1221901.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 吉林、长春 | 2026-12-23 | — |
 | **零跑汽车** | **[校招-IE工程师(J18216)](https://jinliqiuzhi.com/jobs/1221290.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 金华 | 2026-12-22 | — |
 | **河钢股份** | **[生产科科员](https://jinliqiuzhi.com/jobs/1221081.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 衡水 | 2026-12-22 | — |
@@ -213,10 +217,6 @@
 | **北控城市环境服务集团** | **[管培生/管理培训生-西北区域（北控城市资源）](https://jinliqiuzhi.com/jobs/1183054.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 图木舒克、中卫、哈密 | 2026-11-26 | — |
 | ↳ | **[管培生/管理培训生-华南区域（北控城市资源）](https://jinliqiuzhi.com/jobs/1183053.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 深圳 | 2026-11-26 | — |
 | ↳ | **[管培生/管理培训生-贵州区域（北控城市资源）](https://jinliqiuzhi.com/jobs/1183052.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | — | 2026-11-26 | — |
-| **杭州锦江集团** | **[未来星计划管培生（技术方向）](https://jinliqiuzhi.com/jobs/1173040.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | — | 2026-11-25 | — |
-| **奥士康科技** | **[星火计划（肇庆）](https://jinliqiuzhi.com/jobs/1172584.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 肇庆 | 2026-11-25 | — |
-| ↳ | **[星火计划（益阳）](https://jinliqiuzhi.com/jobs/1172583.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 肇庆 | 2026-11-25 | — |
-| ↳ | **[星火计划（南通）](https://jinliqiuzhi.com/jobs/1172582.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 肇庆 | 2026-11-25 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
