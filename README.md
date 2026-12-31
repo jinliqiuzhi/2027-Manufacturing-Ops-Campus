@@ -1,8 +1,8 @@
 # 2027 生产营运校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的生产营运方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **150** 个，每天自动更新。
+最近 30 天企业官网新发布的生产营运方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **146** 个，每天自动更新。
 
-最近更新：**2026-12-30**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-31**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>150</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/manufacturing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_manufacturing-ops_campus">锦鲤求职 · 生产营运校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>146</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/manufacturing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_manufacturing-ops_campus">锦鲤求职 · 生产营运校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/manufacturing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_manufacturing-ops_campus">
@@ -30,17 +30,18 @@
 
 ## 目录
 
-- [生产设备管理](#生产设备管理)（51）
-- [生产计划/物料管理(PMC)](#生产计划物料管理pmc)（15）
-- [生产组长/拉长](#生产组长拉长)（10）
+- [生产设备管理](#生产设备管理)（52）
+- [生产计划/物料管理(PMC)](#生产计划物料管理pmc)（14）
+- [生产组长/拉长](#生产组长拉长)（11）
 - [厂务](#厂务)（3）
 - [车间主任](#车间主任)（1）
-- [其他](#其他)（70）
+- [其他](#其他)（65）
 
 ## 生产设备管理
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **华润三九** | **[生产管培生-设备方向](https://jinliqiuzhi.com/jobs/1231191.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)** | 深圳 | 2026-12-30 | — |
 | **海南逸盛石化** | **[综合岗管培生](https://jinliqiuzhi.com/jobs/1230455.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)** | 儋州 | 2026-12-29 | — |
 | **浙江三狮南方新材料** | **[生产技术管培生（27届本科及以上）(J10986)](https://jinliqiuzhi.com/jobs/1229639.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)** | 杭州、宁波、嘉兴 | 2026-12-29 | — |
 | ↳ | **[生产技术管培生（27届本科及以上）(J10986)](https://jinliqiuzhi.com/jobs/1229249.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)** | 杭州、宁波、嘉兴 | 2026-12-29 | — |
@@ -61,6 +62,7 @@
 | ↳ | **[生产运行](https://jinliqiuzhi.com/jobs/1211420.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)** | 淮南 | 2026-12-16 | — |
 | **宜宾人才发展集团** | **[校招-四川省宜宾普拉斯包装材料有限公司-设备技术A000IQ](https://jinliqiuzhi.com/jobs/1209291.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)** | 宜宾 | 2026-12-15 | — |
 | ↳ | **[校招-宜宾普什联动科技有限公司-设备工程师A000IG](https://jinliqiuzhi.com/jobs/1209280.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)** | 宜宾 | 2026-12-15 | — |
+| **海信** | **[设备维保管培生(J47002)](https://jinliqiuzhi.com/jobs/1208540.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)** | 青岛 | 2026-12-15 | — |
 | **中电智能卡** | **[管培生-生产工程师](https://jinliqiuzhi.com/jobs/1208996.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)** | 北京 | 2026-12-15 | — |
 | ↳ | **[管培生-生产工程师](https://jinliqiuzhi.com/jobs/1208636.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)** | 北京 | 2026-12-15 | — |
 | **Ferrero** | **[Maintenance Trainee (Graduate Program)](https://jinliqiuzhi.com/jobs/1227145.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)** | 杭州 | 2026-12-15 | — |
@@ -91,12 +93,12 @@
 | **江苏永鼎** | **[设备工程师（光缆）](https://jinliqiuzhi.com/jobs/1192720.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)** | 苏州 | 2026-12-04 | — |
 | **哈电集团重型装备** | **[装备技术员](https://jinliqiuzhi.com/jobs/1191892.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)** | 秦皇岛 | 2026-12-04 | — |
 | **太原钢铁** | **[机械设备管理（太钢天管）](https://jinliqiuzhi.com/jobs/1184389.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)** | 天津 | 2026-12-02 | — |
-| **复星万邦医药集团** | **[（27校招）- 设备工程师(J15228)](https://jinliqiuzhi.com/jobs/1187628.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86)** | 徐州 | 2026-12-01 | — |
 
 ## 生产计划/物料管理(PMC)
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **芯朋微** | **[计划工程师](https://jinliqiuzhi.com/jobs/1232128.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 无锡 | 2026-12-30 | — |
 | **达瑞电子** | **[PMC助理](https://jinliqiuzhi.com/jobs/1230486.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 东莞 | 2026-12-29 | — |
 | **中航通飞华南飞机工业** | **[生产管理岗](https://jinliqiuzhi.com/jobs/1223542.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 珠海 | 2026-12-24 | — |
 | **零八一电子集团四川红轮机械** | **[生产调度](https://jinliqiuzhi.com/jobs/1219538.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 广元 | 2026-12-22 | — |
@@ -104,19 +106,18 @@
 | **湖南航天诚远精密机械** | **[项目调度](https://jinliqiuzhi.com/jobs/1217358.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 长沙 | 2026-12-21 | — |
 | **工业富联** | **[PMc（机构段）](https://jinliqiuzhi.com/jobs/1212659.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 深圳 | 2026-12-16 | — |
 | **宜宾人才发展集团** | **[校招-宜宾普什联动科技有限公司-精益制造工程师A000IH](https://jinliqiuzhi.com/jobs/1209279.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 宜宾 | 2026-12-15 | — |
-| **移远通信** | **[27届校招-助理物控工程师（常州）](https://jinliqiuzhi.com/jobs/1209686.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 常州 | 2026-12-15 | — |
 | **保定金隅混凝土** | **[运营调度](https://jinliqiuzhi.com/jobs/1198096.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 保定 | 2026-12-08 | — |
 | **徐州徐工基础工程机械** | **[生产排程管理助理工程师](https://jinliqiuzhi.com/jobs/1194916.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | — | 2026-12-07 | — |
 | **江苏永鼎** | **[PMC工程师](https://jinliqiuzhi.com/jobs/1192739.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 六安 | 2026-12-04 | — |
 | **哈电集团重型装备** | **[计调员](https://jinliqiuzhi.com/jobs/1191883.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 秦皇岛 | 2026-12-04 | — |
 | **申菱环境** | **[配套工（大专-高州）](https://jinliqiuzhi.com/jobs/1193362.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 茂名 | 2026-12-02 | — |
 | **帝迈生物** | **[PC交付员](https://jinliqiuzhi.com/jobs/1187402.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 深圳 | 2026-12-02 | — |
-| **北电数智** | **[生产制造岗](https://jinliqiuzhi.com/jobs/1186197.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E8%AE%A1%E5%88%92%2F%E7%89%A9%E6%96%99%E7%AE%A1%E7%90%86(PMC))** | 北京 | 2026-12-02 | — |
 
 ## 生产组长/拉长
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **福建亲亲** | **[生产管培生](https://jinliqiuzhi.com/jobs/1232295.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E7%BB%84%E9%95%BF%2F%E6%8B%89%E9%95%BF)** | 泉州、仙桃、孝感 | 2026-12-30 | — |
 | **达瑞电子** | **[生产储干](https://jinliqiuzhi.com/jobs/1230485.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E7%BB%84%E9%95%BF%2F%E6%8B%89%E9%95%BF)** | 东莞 | 2026-12-29 | — |
 | ↳ | **[生产储干(昆山)](https://jinliqiuzhi.com/jobs/1230487.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E7%BB%84%E9%95%BF%2F%E6%8B%89%E9%95%BF)** | 苏州 | 2026-12-29 | — |
 | ↳ | **[生产储干(东莞)](https://jinliqiuzhi.com/jobs/1230490.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=%E7%94%9F%E4%BA%A7%E7%BB%84%E9%95%BF%2F%E6%8B%89%E9%95%BF)** | 东莞 | 2026-12-29 | — |
@@ -146,6 +147,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **湖北远大富驰医药化工** | **[生产管培生（生产管理方向）](https://jinliqiuzhi.com/jobs/1232687.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 黄石 | 2026-12-30 | — |
 | **信安** | **[生产管培生(J10220)](https://jinliqiuzhi.com/jobs/1230903.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 济南 | 2026-12-29 | — |
 | **药明生物** | **[精益运营专家-2027](https://jinliqiuzhi.com/jobs/1230199.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 无锡 | 2026-12-29 | — |
 | **海南逸盛石化** | **[工艺技术员](https://jinliqiuzhi.com/jobs/1230444.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 儋州 | 2026-12-29 | — |
@@ -169,7 +171,6 @@
 | **南通中远海运重工装备** | **[生产管理岗](https://jinliqiuzhi.com/jobs/1217307.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 南通 | 2026-12-21 | — |
 | **广东中远海运重工** | **[生产管理/技术设计岗](https://jinliqiuzhi.com/jobs/1217295.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 东莞 | 2026-12-21 | — |
 | ↳ | **[生产操作工](https://jinliqiuzhi.com/jobs/1217294.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 东莞 | 2026-12-21 | — |
-| **广州南沙海港集装箱码头** | **[操作业务岗](https://jinliqiuzhi.com/jobs/1217338.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 广州 | 2026-12-19 | — |
 | **恒瑞医药** | **[生产工艺技术员（郫都区）](https://jinliqiuzhi.com/jobs/1215664.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 成都 | 2026-12-18 | — |
 | **福伟科技** | **[生产、制造、设备、工艺技术培养生](https://jinliqiuzhi.com/jobs/1218932.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 嘉兴 | 2026-12-18 | — |
 | **软通动力** | **[【27届】NPI工程师](https://jinliqiuzhi.com/jobs/1216297.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 北京 | 2026-12-18 | — |
@@ -211,11 +212,6 @@
 | **富特科技** | **[精益管培生](https://jinliqiuzhi.com/jobs/1186594.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 湖州 | 2026-12-03 | — |
 | **云图控股** | **[化工核心岗位培养岗](https://jinliqiuzhi.com/jobs/1186536.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | — | 2026-12-03 | — |
 | **海大集团** | **[珠海容川-生产校招生](https://jinliqiuzhi.com/jobs/1188926.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 珠海 | 2026-12-02 | — |
-| **上海金鹏源辐照技术** | **[运行人员](https://jinliqiuzhi.com/jobs/1188537.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 上海 | 2026-12-02 | — |
-| **申菱环境** | **[智能制造管培生（茂名）大专](https://jinliqiuzhi.com/jobs/1193360.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 茂名 | 2026-12-01 | — |
-| ↳ | **[智能制造管培生（天津）大专](https://jinliqiuzhi.com/jobs/1189870.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 天津 | 2026-12-01 | — |
-| **际华集团** | **[生产管理岗](https://jinliqiuzhi.com/jobs/1183077.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 昌吉回族自治州、阿克苏、和田 | 2026-12-01 | — |
-| ↳ | **[生产管理岗](https://jinliqiuzhi.com/jobs/1180973.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_manufacturing-ops_campus&utm_content=other)** | 昌吉回族自治州、阿克苏、和田 | 2026-12-01 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
